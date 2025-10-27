@@ -26,7 +26,7 @@ Each task is implemented in a way that ensures reusability, maintainability, and
 
 ### **1. How did you approach creating more flexible functions with parameters?**
 
-I first identified the values that vary—like names, prices, tax rates, or employment status—and exposed them as parameters.
+I first identified the values that vary—like names, prices, tax rates, or employment status—and exposed them as parameters. Then I added sensible defaults (e.g., discount=0) so the function works out‑of‑the‑box while still being customizable.
 
 ---
 

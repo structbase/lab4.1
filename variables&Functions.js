@@ -11,4 +11,25 @@ function formatFullName(firstName, lastName) {
     return `${lastName}, ${firstName}`;
 }
 
-console.log(formatFullName("John", "Doe"));
+// console.log(formatFullName("John", "Doe"));
+// console.log(formatFullName("ALICE", "smith"));
+// console.log(formatFullName("", "Brown"));  // Error
+
+//    Task 2:  Mathematical Operations with Multiple Parameters
+
+function calculateTotalCost(price, quantity, taxRate) {
+    if (
+        typeof price !== "number" ||
+        typeof quantity !== "number" ||
+        typeof taxRate !== "number"
+    ) {
+        return "Invalid input.";
+    }
+
+    let totalCost = price * quantity * (1 + taxRate);
+    return totalCost;
+}
+
+console.log(calculateTotalCost(1, 5, 0.6));
+console.log(calculateTotalCost(10, 3, 0.07));
+console.log(calculateTotalCost("5", 2, 0.1)); //Error

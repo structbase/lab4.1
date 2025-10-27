@@ -62,7 +62,7 @@ function calculateTotalCost(price, quantity, taxRate, discount = 0) {
         return "Invalid input.";
     }
 
-    let subtotal = price * quantity * (1 - discount); // pre-tax total with or withut task
+    let subtotal = price * quantity * (1 - discount); // pre-tax total with or without discount
     let totalCost = subtotal * (1 + taxRate); // final adjusted total tax
     return totalCost.toFixed(2); 
 }
